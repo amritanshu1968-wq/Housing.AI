@@ -355,7 +355,7 @@ models_exist = (
 # =====================================================================
 if page == "🏠 Home":
     st.markdown('<div class="hero-section fade-in">', unsafe_allow_html=True)
-    st.markdown('<h1 class="hero-title">House Price Prediction Dashboard</h1>', unsafe_allow_html=True)
+    st.markdown('<h1 class="hero-title">House Price Prediction Dashboard ✅ VERSION 2</h1>', unsafe_allow_html=True)
     st.markdown('<p class="hero-subtitle">Deploying machine learning to evaluate real estate valuation trends across California. Explore historical datasets, examine feature insights, retrain regression pipelines, and predict house values with high fidelity.</p>', unsafe_allow_html=True)
     st.markdown('</div>', unsafe_allow_html=True)
     
