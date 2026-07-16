@@ -339,9 +339,7 @@ def get_dataset():
 df = get_dataset()
 metrics = load_metrics()
 
-#added temporarily   
-st.write("Dataset:", df is not None)
-st.write("Metrics:", metrics)
+
 
 # Check if model files exist
 models_exist = (
